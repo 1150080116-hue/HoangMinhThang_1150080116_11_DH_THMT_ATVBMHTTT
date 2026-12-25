@@ -1,0 +1,9 @@
+{
+  "checked_cells": 504,
+  "matched_cells": 504,
+  "max_absolute_difference": 4.223011176862634e-09,
+  "eigenpair_max_residual": 3.552713678800501e-15,
+  "raw_and_mapping_unchanged": true,
+  "saved": true,
+  "scope": "Native data formulas and explicit reconstructions; MINRES fitting and eigenvectors remain Python estimates."
+}

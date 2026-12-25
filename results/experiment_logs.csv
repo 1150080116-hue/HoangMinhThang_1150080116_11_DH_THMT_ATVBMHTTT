@@ -1,0 +1,65 @@
+timestamp,independent_var,dependent_var,test_type,num_groups,total_N,dof,statistic,p_value,effect_size,execution_ms,ram_used_mb,seed,alpha,is_significant
+2026-10-17T13:45:42.318460,Trường bạn đang theo học:,Hệ thống an ninh/báo cháy trong nhà có kết nối mạng,One-way ANOVA,5,111,4,2.1821,0.0759,0.0761,3.157,136.13,42,0.05,False
+2026-10-17T13:45:42.322259,Trường bạn đang theo học:,Ô tô kết nối internet (của bạn hoặc gia đình),One-way ANOVA,5,110,4,0.349,0.8442,0.0131,4.458,136.16,42,0.05,False
+2026-10-17T13:45:42.326787,Trường bạn đang theo học:,Dark web,One-way ANOVA,5,109,4,0.7061,0.5895,0.0264,2.607,136.16,42,0.05,False
+2026-10-17T13:45:42.329456,Trường bạn đang theo học:,"Các thiết bị IoT bạn sở hữu (tủ lạnh, máy sưởi, thiết bị nhà thông minh...)",One-way ANOVA,5,110,4,3.4909,0.0102,0.1174,3.64,136.18,42,0.05,True
+2026-10-17T13:45:42.333219,Trường bạn đang theo học:,"Tài khoản mạng xã hội (Facebook, Zalo, TikTok...)",One-way ANOVA,5,110,4,0.5496,0.6997,0.0205,2.946,136.18,42,0.05,False
+2026-10-17T13:45:42.336225,Trường bạn đang theo học:,Ví điện tử / ứng dụng ngân hàng,One-way ANOVA,5,109,4,0.557,0.6943,0.021,2.624,136.18,42,0.05,False
+2026-10-17T13:45:42.338927,Trường bạn đang theo học:,"Điện thoại, đồng hồ thông minh",One-way ANOVA,5,110,4,1.0676,0.3763,0.0391,2.853,136.18,42,0.05,False
+2026-10-17T13:45:42.341841,Trường bạn đang theo học:,Công nghệ và dữ liệu tích hợp ngày càng nhanh làm tăng rủi ro an ninh mạng của tôi,One-way ANOVA,5,110,4,0.6434,0.6328,0.0239,2.458,136.19,42,0.05,False
+2026-10-17T13:45:42.344361,Trường bạn đang theo học:,"Rủi ro của tôi cao hơn đáng kể vì các tổ chức bên thứ ba (ngân hàng, nhà cung cấp điện, cơ sở y tế) giữ thông tin cá nhân của tôi",One-way ANOVA,5,111,4,1.3294,0.2638,0.0478,3.182,136.19,42,0.05,False
+2026-10-17T13:45:42.347633,Trường bạn đang theo học:,Dùng WiFi công cộng làm tăng rủi ro cho tài khoản của tôi,One-way ANOVA,5,109,4,0.9419,0.4429,0.035,2.854,136.19,42,0.05,False
+2026-10-17T13:45:42.350548,Trường bạn đang theo học:,Dùng chung một mật khẩu cho nhiều tài khoản làm tăng rủi ro bị chiếm tài khoản,One-way ANOVA,5,111,4,0.6195,0.6496,0.0228,2.575,136.19,42,0.05,False
+2026-10-17T13:45:42.353192,Trường bạn đang theo học:,Chia sẻ mã OTP cho người khác có thể dẫn đến mất tiền hoặc mất tài khoản,One-way ANOVA,5,111,4,0.8161,0.5176,0.0299,2.743,136.19,42,0.05,False
+2026-10-17T13:45:42.356031,Trường bạn đang theo học:,"Không gian mạng luôn thay đổi, không bao giờ đứng yên",One-way ANOVA,5,107,4,0.7938,0.5318,0.0302,2.949,136.19,42,0.05,False
+2026-10-17T13:45:42.359091,Trường bạn đang theo học:,Lượng dữ liệu cứ tăng mãi; càng nhiều dữ liệu thì càng nhiều rủi ro,One-way ANOVA,5,111,4,1.7079,0.1537,0.0605,3.719,136.19,42,0.05,False
+2026-10-17T13:45:42.362921,Trường bạn đang theo học:,Công nghệ ngày càng kết nối với nhau nên hậu quả của một sự cố lan rất nhanh,One-way ANOVA,5,111,4,1.7068,0.1539,0.0605,3.245,136.19,42,0.05,False
+2026-10-17T13:45:42.366247,Trường bạn đang theo học:,"Các chiêu lừa đảo (giả mạo, deepfake, tin nhắn lừa đảo do AI tạo) ngày càng tinh vi",One-way ANOVA,5,111,4,0.0239,0.9989,0.0009,2.655,136.2,42,0.05,False
+2026-10-17T13:45:42.369144,Bạn đang học năm nào:,Hệ thống an ninh/báo cháy trong nhà có kết nối mạng,One-way ANOVA,4,111,3,0.9473,0.4206,0.0259,2.067,136.25,42,0.05,False
+2026-10-17T13:45:42.371269,Bạn đang học năm nào:,Ô tô kết nối internet (của bạn hoặc gia đình),One-way ANOVA,4,110,3,1.759,0.1595,0.0474,2.285,136.26,42,0.05,False
+2026-10-17T13:45:42.373635,Bạn đang học năm nào:,Dark web,One-way ANOVA,4,109,3,0.7899,0.5022,0.0221,2.348,136.26,42,0.05,False
+2026-10-17T13:45:42.376049,Bạn đang học năm nào:,"Các thiết bị IoT bạn sở hữu (tủ lạnh, máy sưởi, thiết bị nhà thông minh...)",One-way ANOVA,4,110,3,1.4922,0.2209,0.0405,2.305,136.26,42,0.05,False
+2026-10-17T13:45:42.378429,Bạn đang học năm nào:,"Tài khoản mạng xã hội (Facebook, Zalo, TikTok...)",One-way ANOVA,4,110,3,0.218,0.8837,0.0061,2.307,136.27,42,0.05,False
+2026-10-17T13:45:42.380810,Bạn đang học năm nào:,Ví điện tử / ứng dụng ngân hàng,One-way ANOVA,4,109,3,1.8248,0.1472,0.0496,2.393,136.27,42,0.05,False
+2026-10-17T13:45:42.383265,Bạn đang học năm nào:,"Điện thoại, đồng hồ thông minh",One-way ANOVA,4,110,3,0.227,0.8774,0.0064,2.127,136.27,42,0.05,False
+2026-10-17T13:45:42.385453,Bạn đang học năm nào:,Công nghệ và dữ liệu tích hợp ngày càng nhanh làm tăng rủi ro an ninh mạng của tôi,One-way ANOVA,4,110,3,0.2491,0.8618,0.007,2.153,136.27,42,0.05,False
+2026-10-17T13:45:42.387681,Bạn đang học năm nào:,"Rủi ro của tôi cao hơn đáng kể vì các tổ chức bên thứ ba (ngân hàng, nhà cung cấp điện, cơ sở y tế) giữ thông tin cá nhân của tôi",One-way ANOVA,4,111,3,0.9962,0.3976,0.0272,2.418,136.27,42,0.05,False
+2026-10-17T13:45:42.390165,Bạn đang học năm nào:,Dùng WiFi công cộng làm tăng rủi ro cho tài khoản của tôi,One-way ANOVA,4,109,3,1.0226,0.3858,0.0284,2.648,136.27,42,0.05,False
+2026-10-17T13:45:42.392926,Bạn đang học năm nào:,Dùng chung một mật khẩu cho nhiều tài khoản làm tăng rủi ro bị chiếm tài khoản,One-way ANOVA,4,111,3,1.4069,0.2448,0.038,3.281,136.27,42,0.05,False
+2026-10-17T13:45:42.396285,Bạn đang học năm nào:,Chia sẻ mã OTP cho người khác có thể dẫn đến mất tiền hoặc mất tài khoản,One-way ANOVA,4,111,3,0.9732,0.4083,0.0266,2.624,136.27,42,0.05,False
+2026-10-17T13:45:42.398977,Bạn đang học năm nào:,"Không gian mạng luôn thay đổi, không bao giờ đứng yên",One-way ANOVA,4,107,3,0.4346,0.7287,0.0125,2.408,136.27,42,0.05,False
+2026-10-17T13:45:42.401457,Bạn đang học năm nào:,Lượng dữ liệu cứ tăng mãi; càng nhiều dữ liệu thì càng nhiều rủi ro,One-way ANOVA,4,111,3,0.9321,0.4279,0.0255,2.193,136.27,42,0.05,False
+2026-10-17T13:45:42.403716,Bạn đang học năm nào:,Công nghệ ngày càng kết nối với nhau nên hậu quả của một sự cố lan rất nhanh,One-way ANOVA,4,111,3,0.0699,0.9759,0.002,2.205,136.27,42,0.05,False
+2026-10-17T13:45:42.406003,Bạn đang học năm nào:,"Các chiêu lừa đảo (giả mạo, deepfake, tin nhắn lừa đảo do AI tạo) ngày càng tinh vi",One-way ANOVA,4,111,3,1.3015,0.2778,0.0352,2.894,136.27,42,0.05,False
+2026-10-17T13:45:42.409358,Nhóm ngành bạn đang học,Hệ thống an ninh/báo cháy trong nhà có kết nối mạng,One-way ANOVA,5,111,4,0.4622,0.7633,0.0171,2.855,136.29,42,0.05,False
+2026-10-17T13:45:42.412277,Nhóm ngành bạn đang học,Ô tô kết nối internet (của bạn hoặc gia đình),One-way ANOVA,5,110,4,1.1986,0.3159,0.0437,2.867,136.29,42,0.05,False
+2026-10-17T13:45:42.415236,Nhóm ngành bạn đang học,Dark web,One-way ANOVA,5,109,4,1.3266,0.265,0.0485,2.83,136.29,42,0.05,False
+2026-10-17T13:45:42.418125,Nhóm ngành bạn đang học,"Các thiết bị IoT bạn sở hữu (tủ lạnh, máy sưởi, thiết bị nhà thông minh...)",One-way ANOVA,5,110,4,0.255,0.906,0.0096,2.411,136.29,42,0.05,False
+2026-10-17T13:45:42.420591,Nhóm ngành bạn đang học,"Tài khoản mạng xã hội (Facebook, Zalo, TikTok...)",One-way ANOVA,5,110,4,2.1265,0.0826,0.0749,2.812,136.29,42,0.05,False
+2026-10-17T13:45:42.423489,Nhóm ngành bạn đang học,Ví điện tử / ứng dụng ngân hàng,One-way ANOVA,5,109,4,1.2508,0.2942,0.0459,3.486,136.3,42,0.05,False
+2026-10-17T13:45:42.427047,Nhóm ngành bạn đang học,"Điện thoại, đồng hồ thông minh",One-way ANOVA,5,110,4,0.9788,0.4224,0.0359,2.625,136.3,42,0.05,False
+2026-10-17T13:45:42.429736,Nhóm ngành bạn đang học,Công nghệ và dữ liệu tích hợp ngày càng nhanh làm tăng rủi ro an ninh mạng của tôi,One-way ANOVA,5,110,4,1.344,0.2586,0.0487,2.69,136.3,42,0.05,False
+2026-10-17T13:45:42.432487,Nhóm ngành bạn đang học,"Rủi ro của tôi cao hơn đáng kể vì các tổ chức bên thứ ba (ngân hàng, nhà cung cấp điện, cơ sở y tế) giữ thông tin cá nhân của tôi",One-way ANOVA,5,111,4,2.3337,0.0604,0.0809,2.544,136.3,42,0.05,False
+2026-10-17T13:45:42.435104,Nhóm ngành bạn đang học,Dùng WiFi công cộng làm tăng rủi ro cho tài khoản của tôi,One-way ANOVA,5,109,4,3.8694,0.0057,0.1295,2.499,136.3,42,0.05,True
+2026-10-17T13:45:42.437659,Nhóm ngành bạn đang học,Dùng chung một mật khẩu cho nhiều tài khoản làm tăng rủi ro bị chiếm tài khoản,One-way ANOVA,5,111,4,1.9009,0.1157,0.0669,3.758,136.3,42,0.05,False
+2026-10-17T13:45:42.441500,Nhóm ngành bạn đang học,Chia sẻ mã OTP cho người khác có thể dẫn đến mất tiền hoặc mất tài khoản,One-way ANOVA,5,111,4,1.1922,0.3186,0.0431,2.971,136.3,42,0.05,False
+2026-10-17T13:45:42.444536,Nhóm ngành bạn đang học,"Không gian mạng luôn thay đổi, không bao giờ đứng yên",One-way ANOVA,5,107,4,1.5496,0.1935,0.0573,2.585,136.3,42,0.05,False
+2026-10-17T13:45:42.447192,Nhóm ngành bạn đang học,Lượng dữ liệu cứ tăng mãi; càng nhiều dữ liệu thì càng nhiều rủi ro,One-way ANOVA,5,111,4,1.56,0.1904,0.0556,2.758,136.3,42,0.05,False
+2026-10-17T13:45:42.450028,Nhóm ngành bạn đang học,Công nghệ ngày càng kết nối với nhau nên hậu quả của một sự cố lan rất nhanh,One-way ANOVA,5,111,4,1.305,0.2729,0.0469,2.615,136.3,42,0.05,False
+2026-10-17T13:45:42.452704,Nhóm ngành bạn đang học,"Các chiêu lừa đảo (giả mạo, deepfake, tin nhắn lừa đảo do AI tạo) ngày càng tinh vi",One-way ANOVA,5,111,4,0.6947,0.5973,0.0255,2.537,136.31,42,0.05,False
+2026-10-17T13:45:42.455756,Giới tính,Hệ thống an ninh/báo cháy trong nhà có kết nối mạng,Welch's t-test,2,111,109,-1.2415,0.2173,-0.2354,2.822,136.32,42,0.05,False
+2026-10-17T13:45:42.458645,Giới tính,Ô tô kết nối internet (của bạn hoặc gia đình),Welch's t-test,2,110,108,1.0653,0.2895,0.2059,2.502,136.32,42,0.05,False
+2026-10-17T13:45:42.461275,Giới tính,Dark web,Welch's t-test,2,109,107,1.7846,0.0779,0.3577,1.96,136.32,42,0.05,False
+2026-10-17T13:45:42.463312,Giới tính,"Các thiết bị IoT bạn sở hữu (tủ lạnh, máy sưởi, thiết bị nhà thông minh...)",Welch's t-test,2,110,108,2.9485,0.0042,0.5934,1.957,136.32,42,0.05,True
+2026-10-17T13:45:42.465330,Giới tính,"Tài khoản mạng xã hội (Facebook, Zalo, TikTok...)",Welch's t-test,2,110,108,1.0194,0.3105,0.1949,1.563,136.32,42,0.05,False
+2026-10-17T13:45:42.466946,Giới tính,Ví điện tử / ứng dụng ngân hàng,Welch's t-test,2,109,107,0.3888,0.6982,0.0731,1.486,136.32,42,0.05,False
+2026-10-17T13:45:42.468483,Giới tính,"Điện thoại, đồng hồ thông minh",Welch's t-test,2,110,108,0.4341,0.6652,0.0839,1.482,136.32,42,0.05,False
+2026-10-17T13:45:42.470031,Giới tính,Công nghệ và dữ liệu tích hợp ngày càng nhanh làm tăng rủi ro an ninh mạng của tôi,Welch's t-test,2,110,108,1.1936,0.2361,0.2409,2.953,136.33,42,0.05,False
+2026-10-17T13:45:42.473125,Giới tính,"Rủi ro của tôi cao hơn đáng kể vì các tổ chức bên thứ ba (ngân hàng, nhà cung cấp điện, cơ sở y tế) giữ thông tin cá nhân của tôi",Welch's t-test,2,111,109,0.5417,0.5894,0.1071,2.12,136.33,42,0.05,False
+2026-10-17T13:45:42.475311,Giới tính,Dùng WiFi công cộng làm tăng rủi ro cho tài khoản của tôi,Welch's t-test,2,109,107,0.2051,0.838,0.0407,1.782,136.33,42,0.05,False
+2026-10-17T13:45:42.477172,Giới tính,Dùng chung một mật khẩu cho nhiều tài khoản làm tăng rủi ro bị chiếm tài khoản,Welch's t-test,2,111,109,-0.9697,0.3344,-0.1791,2.167,136.33,42,0.05,False
+2026-10-17T13:45:42.479404,Giới tính,Chia sẻ mã OTP cho người khác có thể dẫn đến mất tiền hoặc mất tài khoản,Welch's t-test,2,111,109,-0.0142,0.9887,-0.0027,2.028,136.33,42,0.05,False
+2026-10-17T13:45:42.481525,Giới tính,"Không gian mạng luôn thay đổi, không bao giờ đứng yên",Welch's t-test,2,107,105,-0.1354,0.8926,-0.0269,1.911,136.33,42,0.05,False
+2026-10-17T13:45:42.483507,Giới tính,Lượng dữ liệu cứ tăng mãi; càng nhiều dữ liệu thì càng nhiều rủi ro,Welch's t-test,2,111,109,0.6952,0.489,0.141,1.764,136.33,42,0.05,False
+2026-10-17T13:45:42.485343,Giới tính,Công nghệ ngày càng kết nối với nhau nên hậu quả của một sự cố lan rất nhanh,Welch's t-test,2,111,109,0.6234,0.5343,0.1153,1.906,136.33,42,0.05,False
+2026-10-17T13:45:42.487341,Giới tính,"Các chiêu lừa đảo (giả mạo, deepfake, tin nhắn lừa đảo do AI tạo) ngày càng tinh vi",Welch's t-test,2,111,109,-0.1197,0.905,-0.0227,2.182,136.33,42,0.05,False

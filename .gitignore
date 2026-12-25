@@ -1,0 +1,17 @@
+# Byte-compiled / cache / Jupyter
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# Office temporary lock & backup files
+~$*
+*.tmp
+*.bak
+
+# Draft / working folders & Drive-only deliverables outside GitHub scope
+_logo_work/
+output/word_rewrite/
+output/doi_chieu_slide/
+*_TheoSuon.docx
+1150080116_HoangMinhThang_11_DH_THMT.docx
+BaoCao_CuoiKy_ATBMHTTT.pptx

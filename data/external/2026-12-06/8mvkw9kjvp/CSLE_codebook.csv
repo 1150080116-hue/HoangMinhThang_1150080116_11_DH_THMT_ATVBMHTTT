@@ -1,0 +1,84 @@
+variable,description,type,allowed_values,notes
+participant_id,Anonymous sequential identifier,string,P001-P233,Carries no link to names or to the original form export
+sex,Sex,categorical,Female; Male,
+marital_status,Marital status,categorical,Married; Not yet married,
+highest_qualification,Highest qualification,categorical,Bachelor's / D-IV; Master's,
+school_level,School level taught,categorical,Junior secondary (SMP/MTs); Primary (SD/MI); Senior secondary (SMA/MA); Vocational and special (SMK/SLB/MAK),
+subject_taught,Subject area taught,categorical,"Arts, skills and vocational; Class teacher; Guidance and counselling; Language and literature; Mathematics and natural sciences (MIPA); Multiple subjects; Religion and character education; Social studies (IPS) and civics",4 respondents who selected more than one subject area are recoded to 'Multiple subjects' to prevent re-identification
+school_location,Location of main school,categorical,Rural; Urban,
+home_location,Location of respondent's residence,categorical,Rural; Urban,
+school_management,School management type,categorical,"Private, independent; Private, state-aided; Public",
+province,Province of main school,categorical,Riau; West Java,2 respondents from Banten are recoded to West Java to prevent re-identification; free-text spellings harmonised
+ict_training,Prior general computer / ICT training or course,categorical,No; Yes,
+ict_training_level,Level of that training,categorical,Advanced; Basic; Not applicable,'Not applicable' = follow-up left blank. Preserved as collected: 5 respondents answered No to ict_training but gave a level; 3 answered Yes but gave none
+cyber_training,Prior cybersecurity course,categorical,No; Yes,
+cyber_training_provider,Provider of that course,categorical,Local government; Not applicable; Private sector / industry; School,'Not applicable' = follow-up left blank. Preserved as collected: 11 respondents answered No to cyber_training but named a provider; 0 answered Yes but named none
+school_wifi,School provides Wi-Fi,categorical,No; Yes,
+KN01,Knowledge item 1 (full text in instrument file),integer,1-5,
+KN02,Knowledge item 2 (full text in instrument file),integer,1-5,
+KN03,Knowledge item 3 (full text in instrument file),integer,1-5,
+KN04,Knowledge item 4 (full text in instrument file),integer,1-5,
+KN05,Knowledge item 5 (full text in instrument file),integer,1-5,
+KN06,Knowledge item 6 (full text in instrument file),integer,1-5,
+KN07,Knowledge item 7 (full text in instrument file),integer,1-5,
+KN08,Knowledge item 8 (full text in instrument file),integer,1-5,
+KN09,Knowledge item 9 (full text in instrument file),integer,1-5,
+KN10,Knowledge item 10 (full text in instrument file),integer,1-5,
+KN11,Knowledge item 11 (full text in instrument file),integer,1-5,
+KN12,Knowledge item 12 (full text in instrument file),integer,1-5,
+KN13,Knowledge item 13 (full text in instrument file),integer,1-5,
+KN14,Knowledge item 14 (full text in instrument file),integer,1-5,
+KN15,Knowledge item 15 (full text in instrument file),integer,1-5,
+KN16,Knowledge item 16 (full text in instrument file),integer,1-5,
+KN17,Knowledge item 17 (full text in instrument file),integer,1-5,
+KN18,Knowledge item 18 (full text in instrument file),integer,1-5,
+KN19,Knowledge item 19 (full text in instrument file),integer,1-5,
+KN20,Knowledge item 20 (full text in instrument file),integer,1-5,
+ET01,Ethics item 1 (full text in instrument file),integer,1-4,Reverse-anchored relative to KN and BH; see README and CSE_mean_reflected
+ET02,Ethics item 2 (full text in instrument file),integer,1-4,Reverse-anchored relative to KN and BH; see README and CSE_mean_reflected
+ET03,Ethics item 3 (full text in instrument file),integer,1-4,Reverse-anchored relative to KN and BH; see README and CSE_mean_reflected
+ET04,Ethics item 4 (full text in instrument file),integer,1-4,Reverse-anchored relative to KN and BH; see README and CSE_mean_reflected
+ET05,Ethics item 5 (full text in instrument file),integer,1-4,Reverse-anchored relative to KN and BH; see README and CSE_mean_reflected
+ET06,Ethics item 6 (full text in instrument file),integer,1-4,Reverse-anchored relative to KN and BH; see README and CSE_mean_reflected
+ET07,Ethics item 7 (full text in instrument file),integer,1-4,Reverse-anchored relative to KN and BH; see README and CSE_mean_reflected
+ET08,Ethics item 8 (full text in instrument file),integer,1-4,Reverse-anchored relative to KN and BH; see README and CSE_mean_reflected
+ET09,Ethics item 9 (full text in instrument file),integer,1-4,Reverse-anchored relative to KN and BH; see README and CSE_mean_reflected
+ET10,Ethics item 10 (full text in instrument file),integer,1-4,Reverse-anchored relative to KN and BH; see README and CSE_mean_reflected
+ET11,Ethics item 11 (full text in instrument file),integer,1-4,Reverse-anchored relative to KN and BH; see README and CSE_mean_reflected
+ET12,Ethics item 12 (full text in instrument file),integer,1-4,Reverse-anchored relative to KN and BH; see README and CSE_mean_reflected
+ET13,Ethics item 13 (full text in instrument file),integer,1-4,Reverse-anchored relative to KN and BH; see README and CSE_mean_reflected
+ET14,Ethics item 14 (full text in instrument file),integer,1-4,Reverse-anchored relative to KN and BH; see README and CSE_mean_reflected
+ET15,Ethics item 15 (full text in instrument file),integer,1-4,Reverse-anchored relative to KN and BH; see README and CSE_mean_reflected
+ET16,Ethics item 16 (full text in instrument file),integer,1-4,Reverse-anchored relative to KN and BH; see README and CSE_mean_reflected
+ET17,Ethics item 17 (full text in instrument file),integer,1-4,Reverse-anchored relative to KN and BH; see README and CSE_mean_reflected
+ET18,Ethics item 18 (full text in instrument file),integer,1-4,Reverse-anchored relative to KN and BH; see README and CSE_mean_reflected
+ET19,Ethics item 19 (full text in instrument file),integer,1-4,Reverse-anchored relative to KN and BH; see README and CSE_mean_reflected
+ET20,Ethics item 20 (full text in instrument file),integer,1-4,Reverse-anchored relative to KN and BH; see README and CSE_mean_reflected
+BH01,Behaviour item 1 (full text in instrument file),integer,1-4,
+BH02,Behaviour item 2 (full text in instrument file),integer,1-4,
+BH03,Behaviour item 3 (full text in instrument file),integer,1-4,
+BH04,Behaviour item 4 (full text in instrument file),integer,1-4,
+BH05,Behaviour item 5 (full text in instrument file),integer,1-4,
+BH06,Behaviour item 6 (full text in instrument file),integer,1-4,
+BH07,Behaviour item 7 (full text in instrument file),integer,1-4,
+BH08,Behaviour item 8 (full text in instrument file),integer,1-4,
+BH09,Behaviour item 9 (full text in instrument file),integer,1-4,
+BH10,Behaviour item 10 (full text in instrument file),integer,1-4,
+BH11,Behaviour item 11 (full text in instrument file),integer,1-4,
+BH12,Behaviour item 12 (full text in instrument file),integer,1-4,
+BH13,Behaviour item 13 (full text in instrument file),integer,1-4,
+BH14,Behaviour item 14 (full text in instrument file),integer,1-4,
+BH15,Behaviour item 15 (full text in instrument file),integer,1-4,
+BH16,Behaviour item 16 (full text in instrument file),integer,1-4,
+BH17,Behaviour item 17 (full text in instrument file),integer,1-4,
+BH18,Behaviour item 18 (full text in instrument file),integer,1-4,
+BH19,Behaviour item 19 (full text in instrument file),integer,1-4,
+BH20,Behaviour item 20 (full text in instrument file),integer,1-4,
+CSK_mean,Mean of KN01-KN20,numeric,1-5,
+CSE_mean_raw,Mean of ET01-ET20 as recorded,numeric,1-4,Raw direction; do not combine with CSK_mean or CSB_mean without reflection
+CSE_mean_reflected,Mean of (5 - ET) over ET01-ET20,numeric,1-4,Common direction with the other two composites
+CSB_mean,Mean of BH01-BH20,numeric,1-4,
+anchor_flag,1 if CSE_mean_raw >= 3.5,binary,0; 1,"Inference from response pattern, not a verified classification; no case removed"
+longstring_ET,1 if all 20 ET items identical,binary,0; 1,
+longstring_KN,1 if all 20 KN items identical,binary,0; 1,
+longstring_BH,1 if all 20 BH items identical,binary,0; 1,

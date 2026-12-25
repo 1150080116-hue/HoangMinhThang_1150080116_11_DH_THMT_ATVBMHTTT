@@ -1,0 +1,15 @@
+﻿item,expected_group,pattern_F1,pattern_F2,communality_LPhiLt,KMO_item,largest_loading,screening_flags,question_vi
+A1,A — Nhận thức,0.5049803208994367,0.135634045490455,0.33904679907924806,0.9107362173030907,F1,Không có cờ theo ngưỡng sàng lọc,"Tôi có thể nhận diện các mối đe dọa an toàn mạng phổ biến như lừa đảo trực tuyến (phishing), mã độc và mã độc tống tiền (ransomware)."
+A2,A — Nhận thức,0.6788530211692319,-0.02751408571243441,0.44369693143304756,0.876967989906633,F1,Không có cờ theo ngưỡng sàng lọc,Tôi hiểu các đặc điểm của một mật khẩu mạnh và cách tạo mật khẩu mạnh.
+A3,A — Nhận thức,0.7205171460929415,-0.004848001277615643,0.5158206103989921,0.8984298439282127,F1,Không có cờ theo ngưỡng sàng lọc,"Tôi nhận thức được các nguy cơ bảo mật từ những đường dẫn, tệp đính kèm và cửa sổ bật lên đáng ngờ."
+A4,A — Nhận thức,0.6102523839698145,0.10744246983145503,0.44679305828395444,0.8954316810410918,F1,Không có cờ theo ngưỡng sàng lọc,Tôi có thể nhận diện một email hoặc trang web lừa đảo.
+A5,A — Nhận thức,0.6416719152901518,0.08702518569228476,0.4728363407028866,0.9225007710845883,F1,Không có cờ theo ngưỡng sàng lọc,Tôi nhận thấy tầm quan trọng của việc cập nhật phần mềm và hệ điều hành.
+A6,A — Nhận thức,0.737937977476689,-0.08977248928060816,0.48911909992932057,0.8974923360422883,F1,Không có cờ theo ngưỡng sàng lọc,Tôi hiểu cách dữ liệu cá nhân có thể bị lạm dụng trên mạng.
+A7,A — Nhận thức,0.690456563411975,-0.012713573768719011,0.4684786658355633,0.8365646566146523,F1,Không có cờ theo ngưỡng sàng lọc,Tôi hiểu cách sử dụng xác thực hai yếu tố (2FA) và lý do nó quan trọng.
+B1,B — Thực hành,0.1097196367013239,0.3985887549792614,0.21282629264801167,0.8541148365691849,F2,"Tải chính < 0,40",Tôi sử dụng các mật khẩu khác nhau cho các tài khoản khác nhau.
+B2,B — Thực hành,0.14879040359763906,0.537316384482513,0.387471340144736,0.8782110340626688,F2,Không có cờ theo ngưỡng sàng lọc,Tôi cập nhật phần mềm thường xuyên.
+B3,B — Thực hành,-0.0366826474344622,0.6286564523571624,0.37445247593724507,0.8991962749536064,F2,Không có cờ theo ngưỡng sàng lọc,Tôi tránh sử dụng Wi-Fi công cộng khi thực hiện các hoạt động nhạy cảm.
+B4,B — Thực hành,0.042473747422064334,0.7113560876829965,0.5367893748977021,0.869363217046365,F2,Không có cờ theo ngưỡng sàng lọc,Tôi kiểm tra địa chỉ trang web (URL) trước khi nhập dữ liệu cá nhân.
+B5,B — Thực hành,-0.11561540964620559,0.7740858798993496,0.5268002491694969,0.8677177102212725,F2,Không có cờ theo ngưỡng sàng lọc,Tôi sử dụng phần mềm diệt virus hoặc phần mềm bảo mật.
+B6,B — Thực hành,0.21982526217550716,0.46840717741868604,0.3664154770976782,0.9149633709334406,F2,Không có cờ theo ngưỡng sàng lọc,Tôi đăng xuất khỏi tất cả tài khoản và thiết bị sau khi sử dụng máy tính dùng chung hoặc máy tính công cộng.
+B7,B — Thực hành,0.2562635408357129,0.4308469976253067,0.35712041809961104,0.8382705200789757,F2,"Chênh tải < 0,20",Tôi sử dụng xác thực hai yếu tố (2FA).
